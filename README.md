@@ -1,4 +1,3 @@
-# novaharvest-web
 # NovaHarvest
 
 ## 1. Arranque del proyecto
@@ -97,3 +96,24 @@ El proyecto NovaHarvest utiliza una arquitectura cliente-servidor formada por tr
 Los archivos estáticos, como CSS e imágenes, también son servidos por la aplicación ASP.NET Core.
 
 De esta manera, la aplicación funciona igual tanto si se accede directamente al backend como si se accede a través de nginx.
+
+## 3. Páginas
+
+El proyecto utiliza las siguientes páginas Razor:
+
+| URL | Fichero .cshtml | Ficheros relacionados | ¿Para qué sirve? |
+|---|---|---|---|
+| `/` | `Pages/Index.cshtml` | No tiene | Muestra la página de inicio de NovaHarvest. |
+| `/surplus` | `Pages/Surplus.cshtml` | `Surplus.cshtml.cs`, `Models/Surplus.cs` | Muestra la información del excedente, los precios y el stock. |
+| `/about` | `Pages/About.cshtml` | No tiene | Muestra información sobre el proyecto. |
+| `/status` | `Pages/Status.cshtml` | `Status.cshtml.cs`, `Models/SiteStats.cs` | Muestra información del servidor y el número de visitas. |
+| `/ticket` | `Pages/Reservations/Ticket.cshtml` | `Ticket.cshtml.cs`, `Ticket.cs` | Muestra el justificante de reserva. |
+
+### Ficheros especiales de Pages
+
+- `_ViewImports.cshtml`: permite importar los espacios de nombres necesarios para las páginas Razor.
+- `_ViewStart.cshtml`: establece el diseño común que utilizarán las páginas.
+- `Shared/_Layout.cshtml`: contiene la estructura común de las páginas, como la cabecera, el menú de navegación, el contenido y el pie de página.
+
+
+

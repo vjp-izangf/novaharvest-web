@@ -107,7 +107,7 @@ El proyecto utiliza las siguientes páginas Razor:
 | `/surplus` | `Pages/Surplus.cshtml` | `Surplus.cshtml.cs`, `Models/Surplus.cs` | Muestra la información del excedente, los precios y el stock. |
 | `/about` | `Pages/About.cshtml` | No tiene | Muestra información sobre el proyecto. |
 | `/status` | `Pages/Status.cshtml` | `Status.cshtml.cs`, `Models/SiteStats.cs` | Muestra información del servidor y el número de visitas. |
-| `/ticket` | `Pages/Reservations/Ticket.cshtml` | `Ticket.cshtml.cs`, `Ticket.cs` | Muestra el justificante de reserva. |
+| `/ticket` | `Pages/Reservations/Ticket.cshtml` | `Ticket.cshtml.cs`, `Models/Ticket.cs` | Muestra el justificante de reserva. |
 
 ### Ficheros especiales de Pages
 

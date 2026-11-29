@@ -17,5 +17,5 @@
 <p>@Model.Boxes cajas de 5kg y @Model.LooseKg kg sueltos</p>
 <p>Valor del excedente: @Model.SurplusValue.ToString("C")</p>
 <p>Estado: @Model.StockStatus</p>
-<p>Nota del productor: <b>@(Model.Surplus.Note ?? "Sin observaciones")</b></p>
+<p>Nota del productor: @(Model.Surplus.Note ?? "Sin observaciones")</p>
 <button disabled="@Model.OutOfStock">Reservar</button>
